@@ -2,7 +2,7 @@
 
 An AI-powered WhatsApp notification routing system that intelligently classifies incoming messages into **Notify**, **Digest**, or **Mute** based on message content, conversation history, user context, and multimedia understanding.
 
-Built for the **HackerRank Orchestrate Hackathon**, this project combines contextual reasoning, multimodal AI, and workflow orchestration to reduce notification overload while ensuring important messages are never missed.
+This project combines contextual reasoning, multimodal AI, and workflow orchestration to reduce notification overload while ensuring important messages are never missed.
 
 ---
 
@@ -29,9 +29,9 @@ Most notifications are irrelevant while important ones often get buried.
 
 This project builds an intelligent routing system that decides whether each incoming message should be:
 
-- 🔔 **Notify** — Immediate attention required
-- 📰 **Digest** — Include in daily summary
-- 🔕 **Mute** — Ignore notification
+-  **Notify** — Immediate attention required
+-  **Digest** — Include in daily summary
+-  **Mute** — Ignore notification
 
 The decision is made using multiple sources of context instead of relying only on message text.
 
